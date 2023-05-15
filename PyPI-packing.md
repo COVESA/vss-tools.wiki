@@ -5,7 +5,7 @@ vss-tools exist as PyPI package.
 * https://pypi.org/project/vss-tools/
 * https://test.pypi.org/project/vss-tools/ (test repo)
 
-### Owners
+## Owners
 
 PyPI has their own accounts. At the moment two VSS maintainers are also PyPI owners for vss-tools:
 
@@ -14,18 +14,54 @@ PyPI has their own accounts. At the moment two VSS maintainers are also PyPI own
 
 It is important to always have at least two owners, as adding users without being owner/maintainer is difficult or even impossible.
 
-## PyPI
+## Upload packages
+Version used is hardcoded in [setup.py](setup.py].
 
-![image](https://github.com/COVESA/vss-tools/assets/30996601/0f81be76-b1d9-48fb-a943-1af799a2f246)
+To upload to main repository
+
+```sh
+git clean -fdx
+python -m build
+python -m twine upload dist/*
+```
 
 
+To upload to TestPyPI
 
-## testPyPI
+```sh
+git clean -fdx
+python -m build
+python -m twine upload --repository testpypi dist/*
+```
+To install released version from main repository:
 
-https://test.pypi.org/manage/project/vss-tools/collaboration/
-![image](https://github.com/COVESA/vss-tools/assets/30996601/d7f7b614-2b4b-4aa4-a1d4-6ccd785c0617)
+```sh
+pip install vss-tools
+```
 
-## Packages Creation
+To install a pre-release you need to use `--pre` and possibly also give a version requirement to avoid finding a matching released version
+
+```sh
+pip install --pre  vss-tools>4.0
+```
+It is unlikely that test repo needs to be used, but if so you might need to specify also main repository as backup to be able to find dependencies.
+
+As `--pre` is used you might need to also specify default repository to find dependencies like anytree.
+
+```sh
+python -m pip install --pre --index-url https://test.pypi.org/simple/ --extra-index-url  https://pypi.org/simple/ vss-tools
+```
+
+After installation, tools like `vspec2x.py` shall be available on your path without the need of cloning the repository.
+For development purposes you can install directly from source:
+
+## Local install
+
+```sh
+pip install -e .
+```
+
+## Package Creation
 
 Packages can be created if you have an account and a token. I.e. packages are up to grab if they do not yet exist
 
@@ -40,3 +76,15 @@ Uploading vss-tools-4.1.dev5.tar.gz
 View at:
 https://pypi.org/project/vss-tools/4.1.dev5/
 ```
+
+
+## PyPI reference image
+
+![image](https://github.com/COVESA/vss-tools/assets/30996601/0f81be76-b1d9-48fb-a943-1af799a2f246)
+
+
+
+## TestPyPI reference image
+
+https://test.pypi.org/manage/project/vss-tools/collaboration/
+![image](https://github.com/COVESA/vss-tools/assets/30996601/d7f7b614-2b4b-4aa4-a1d4-6ccd785c0617)
