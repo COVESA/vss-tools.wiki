@@ -24,6 +24,31 @@ git clean -fdx
 python -m build
 python -m twine upload dist/*
 ```
+After the second step, verify that versions are reported as expected.
+It should look something like this if the intended version is 4.0rc2:
+
+*A lot of lines removed!*
+
+```sh
+user@debian:~/vss-tools$ python -m build
+* Creating virtualenv isolated environment...
+* Installing packages in isolated environment... (setuptools, wheel)
+* Getting build dependencies for sdist...
+* Building sdist...
+Creating tar archive
+removing 'vss-tools-4.0rc2' (and everything under it)
+* Installing packages in isolated environment... (wheel)
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+running install
+running install_lib
+running install_scripts
+removing build/bdist.linux-x86_64/wheel
+Successfully built vss-tools-4.0rc2.tar.gz and vss_tools-4.0rc2-py3-none-any.whl
+user@debian:~/vss-tools$ 
+```
 
 
 To upload to TestPyPI
