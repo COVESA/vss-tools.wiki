@@ -11,6 +11,7 @@ PyPI has their own accounts. At the moment two VSS maintainers are also PyPI own
 
 * Erik Jägervall
 * Sebastian Schildt
+* Paul Boyes
 
 It is important to always have at least two owners, as adding users without being owner/maintainer is difficult or even impossible.
 
