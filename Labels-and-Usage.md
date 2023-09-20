@@ -1,0 +1,1 @@
+See corresponding [VSS page](https://github.com/COVESA/vehicle_signal_specification/wiki/Labels-and-Usage)
