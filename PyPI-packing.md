@@ -21,6 +21,10 @@ Version used is hardcoded in [setup.py](https://github.com/COVESA/vss-tools/blob
 To upload to main repository
 
 ```sh
+
+# If not done before
+pip install twine
+
 git clean -fdx
 python -m build
 python -m twine upload dist/*
