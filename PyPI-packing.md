@@ -16,7 +16,8 @@ PyPI has their own accounts. At the moment two VSS maintainers are also PyPI own
 It is important to always have at least two owners, as adding users without being owner/maintainer is difficult or even impossible.
 
 ## Upload packages
-Version used is hardcoded in [setup.py](https://github.com/COVESA/vss-tools/blob/master/setup.py).
+Version used is hardcoded in [pyproject.toml](https://github.com/COVESA/vss-tools/blob/master/pyproject.toml).
+See [Release Instruction](https://github.com/COVESA/vehicle_signal_specification/wiki/Release-Instructions-and-Checklist#decide-on-version-number-to-use) for version number guidance.
 
 To upload to main repository
 
