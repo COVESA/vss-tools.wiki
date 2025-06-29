@@ -24,7 +24,7 @@ To upload to main repository
 ```sh
 
 # If not done before
-pip install twine
+pip install twine build
 
 git clean -fdx
 python -m build
