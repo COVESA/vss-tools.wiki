@@ -7,11 +7,12 @@ vss-tools exist as PyPI package.
 
 ## Owners
 
-PyPI has their own accounts. At the moment two VSS maintainers are also PyPI owners for vss-tools:
+PyPI has their own accounts. At the moment the following VSS maintainers are also PyPI owners for vss-tools:
 
 * Erik Jägervall
 * Sebastian Schildt
 * Paul Boyes
+* Sebastian Schleemilch
 
 It is important to always have at least two owners, as adding users without being owner/maintainer is difficult or even impossible.
 
