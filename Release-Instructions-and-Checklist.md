@@ -15,6 +15,7 @@ There can be benefits in updating dependencies before each release, some tasks t
 
 We have two files specifying dependencies, `pyproject.toml` and `uv.lock`. The latter is generated from the first. If there is a vulnerability in one of our dependencies a lazy approach is:
 
+* Use bump-my-version to bump version in pyproject.toml
 * First update the lock file by `uv lock -U`, if the vulnerability comes from an indirect dependency or is fixed in a patch on the version we use updating the lock file might be sufficient.
 * If that did not help, do necessary changes in `pyproject.toml` and try updating the lock file again.
 
